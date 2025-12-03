@@ -1,0 +1,1 @@
+# No external dependencies, project uses pure Python

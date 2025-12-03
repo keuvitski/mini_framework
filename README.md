@@ -24,12 +24,15 @@
 
 ## 📁 Структура проекта
 ```
-project/
-├── server.py # WSGI-сервер на сокетах
-├── app.py # WSGI-приложение
-├── main.py # Описание маршрутов
-├── route.py # Декоратор маршрутизации
-
+mini_framework/
+ ├── src/
+ │    ├── arr_route.py
+ │    ├── app.py
+ │    ├── main.py
+ │    └── server.py
+ ├── .gitignore
+ ├── README.md
+ ├── requirements.txt
 ```
 
 ---
